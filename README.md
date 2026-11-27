@@ -51,7 +51,7 @@ The app normalizes and displays these decision-critical fields:
 - Official Grants.gov and agency-announcement links
 
 Reviewed funder records remain in Supabase as a complementary dataset, with an Arizona-first emphasis.
-The admin-only `sync-grants` function can cache federal search records in that
+The admin `sync-grants` function can cache federal search records in that
 table, but the public live search does not depend on a sync being run. Because
 the official API provides both broad search and detailed records, no scraper is
 currently necessary.
