@@ -62,7 +62,7 @@ currently necessary.
 
 - `grant_sources` publishes the current coverage boundary and whether a source is automated
 - provenance and structured eligibility fields extend curated `programs`
-- `saved_opportunities` stores a normalized snapshot of either a live federal record or curated record
+- `saved_opportunities` stores a normalized snapshot of either a live federal or curated record
 - `saved_searches` records exact filters and known result IDs for change detection
 - `opportunity_reminders` powers due reminders and optional email delivery
 
