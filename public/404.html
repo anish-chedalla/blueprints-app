@@ -10,7 +10,7 @@
     // reliable across GitHub Pages' separate 404 document.
     const redirectPath = location.pathname + location.search + location.hash;
     location.replace(
-      location.origin + '/blueprints-app/?redirect=' + encodeURIComponent(redirectPath)
+      location.origin + '/?redirect=' + encodeURIComponent(redirectPath)
     );
   </script>
 </head>

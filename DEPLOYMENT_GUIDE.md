@@ -29,6 +29,16 @@ git push -u origin main
 
 ---
 
+## Custom Domain
+
+The site is served from `https://blueprintsapp.org`.
+
+1. **DNS (Cloudflare)**: four `A` records on `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a `CNAME` from `www` to `anish-chedalla.github.io`. Set all of them to **DNS only**.
+2. **Verify the domain** in your GitHub account settings under **Pages**, and keep the `TXT` record.
+3. **Set the domain** in the repository under **Settings** → **Pages** → **Custom domain**, then turn on **Enforce HTTPS**. A `CNAME` file is not needed with GitHub Actions deployments.
+
+---
+
 ## 3️⃣ Add Repository Secrets
 
 Your app needs environment variables to work. Add these as GitHub secrets:
@@ -91,7 +101,7 @@ npm run deploy
 1. **Check GitHub Actions**: Go to **Actions** tab in your repo to see the deployment status
 2. **Visit your site**: Once complete, visit:
    ```
-   https://anish-chedalla.github.io/blueprints-app/
+   https://blueprintsapp.org/
    ```
 
 ---
@@ -122,9 +132,9 @@ To fix this, add a `404.html` that redirects to `index.html` (optional enhanceme
 
 **Check browser console** for errors:
 
-1. **CORS errors**: Your Supabase project needs to allow your GitHub Pages domain
+1. **Sign-in redirect errors**: Your Supabase project needs to allow your site's domain
    - Go to Supabase Dashboard → Authentication → URL Configuration
-   - Add: `https://anish-chedalla.github.io` to allowed URLs
+   - Add: `https://blueprintsapp.org/**` to the redirect URLs
 
 2. **Environment variables missing**: Check GitHub secrets are set correctly
 
@@ -148,7 +158,7 @@ To fix this, add a `404.html` that redirects to `index.html` (optional enhanceme
 - [ ] `.env` file is in `.gitignore` (never commit API keys!)
 - [ ] GitHub repository secrets are set
 - [ ] Supabase Edge Functions secrets are set
-- [ ] Supabase Auth allows GitHub Pages URL
+- [ ] Supabase Auth allows `https://blueprintsapp.org`
 - [ ] OpenAI API has usage limits set (prevent abuse)
 
 ---
@@ -172,7 +182,7 @@ To fix this, add a `404.html` that redirects to `index.html` (optional enhanceme
 ## 🎉 You're Live!
 
 Your Blueprints app is now deployed at:
-**https://anish-chedalla.github.io/blueprints-app/**
+**https://blueprintsapp.org/**
 
 Share it with Arizona entrepreneurs! 🌵
 

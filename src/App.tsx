@@ -38,7 +38,7 @@ const App = () => missingSupabaseVariables.length > 0 ? (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter basename="/blueprints-app">
+      <BrowserRouter>
         <Suspense fallback={
           <div className="min-h-screen flex items-center justify-center" role="status" aria-label="Loading page">
             <Loader2 className="h-8 w-8 animate-spin text-primary" />

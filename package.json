@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://anish-chedalla.github.io/blueprints-app",
+  "homepage": "https://blueprintsapp.org",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

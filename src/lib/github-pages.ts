@@ -1,13 +1,7 @@
-export const APP_BASENAME = "/blueprints-app";
-
 export function normalizeRedirectPath(path: string): string | null {
   if (!path.startsWith("/") || path.startsWith("//")) return null;
 
-  if (path === APP_BASENAME || path.startsWith(`${APP_BASENAME}/`)) {
-    return path;
-  }
-
-  return `${APP_BASENAME}${path}`;
+  return path;
 }
 
 export function restoreGitHubPagesPath(): void {

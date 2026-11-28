@@ -188,7 +188,7 @@ If you prefer manual setup or CLI doesn't work:
 2. Create an OAuth client with application type **Web application**.
 3. Add these authorized JavaScript origins:
    - `http://localhost:8080`
-   - `https://anish-chedalla.github.io`
+   - `https://blueprintsapp.org`
 4. Add this exact authorized redirect URI (Google redirects to Supabase first, not directly to Pages):
    - `https://xekmklivcrxmkcygytiv.supabase.co/auth/v1/callback`
 5. In Supabase Dashboard → Authentication → Providers → Google, paste the Google **Client ID**
@@ -210,10 +210,10 @@ add each tester's Google account on the OAuth consent screen.
 #### **Set Site URL**
 
 1. **Go to Authentication → URL Configuration**
-2. **Production Site URL**: `https://anish-chedalla.github.io/blueprints-app/`
+2. **Production Site URL**: `https://blueprintsapp.org/`
 3. **Redirect URLs**: Add:
-   - `https://anish-chedalla.github.io/blueprints-app/**`
-   - `http://localhost:8080/blueprints-app/**`
+   - `https://blueprintsapp.org/**`
+   - `http://localhost:8080/**`
 
 These allowlisted routes cover Google callbacks, confirmation links, onboarding, and password recovery.
 Use the exact port printed by Vite if you intentionally run on a different port.
@@ -315,18 +315,14 @@ the primary navigation.
 npm run dev
 ```
 
-The app will start at: **`http://localhost:8080/blueprints-app/`**
-
-**Important:** 
-- The URL **must include** `/blueprints-app/` at the end
-- Don't just go to `http://localhost:8080/`
+The app will start at: **`http://localhost:8080/`**
 
 ---
 
 ## Verify Everything Works
 
 ### **Test Authentication**
-1. Go to `http://localhost:8080/blueprints-app/auth`
+1. Go to `http://localhost:8080/auth`
 2. Sign up with an email and password
 3. You should receive a confirmation email (check spam)
 4. Sign in after confirming
@@ -334,7 +330,7 @@ The app will start at: **`http://localhost:8080/blueprints-app/`**
 6. Use **Continue with Google** and confirm the same account returns to Blueprints
 
 ### **Test Database**
-1. Go to `http://localhost:8080/blueprints-app/grants`
+1. Go to `http://localhost:8080/grants`
 2. You should see live federal results and currently available reviewed Arizona records in one result set.
 3. Go to `/loans` - you should see **17 loan programs** including:
    - State loans (AZ Small Business Loan, Women Business Loan, etc.)
@@ -367,7 +363,7 @@ npm install
 ```
 
 ### **Blank page / 404 errors**
-- Make sure you access: `http://localhost:8081/blueprints-app/` (with the path)
+- Make sure you're using the URL and port that Vite printed
 - Check browser console for errors
 - Verify `.env` file exists and has correct values
 
@@ -446,8 +442,8 @@ Once your development environment is working, you can deploy to GitHub Pages.
 
 3. **Update Supabase Auth URLs:**
    - Go to Supabase Dashboard → Authentication → URL Configuration
-   - Site URL: `https://anish-chedalla.github.io/blueprints-app/`
-   - Redirect allowlist: `https://anish-chedalla.github.io/blueprints-app/**`
+   - Site URL: `https://blueprintsapp.org/`
+   - Redirect allowlist: `https://blueprintsapp.org/**`
 
 ### **Deploy**
 
@@ -463,7 +459,7 @@ git push origin main
 npm run deploy
 ```
 
-Your app will be live at: `https://your-username.github.io/blueprints-app/`
+Your app will be live at: `https://blueprintsapp.org/`
 
 ---
 
