@@ -90,11 +90,11 @@ jobs:
         if: steps.backend-config.outputs.configured == 'true'
         run: |
           supabase link --project-ref "$PROJECT_ID"
-          supabase db push
+          supabase db push --remote="$PROJECT_ID" --yes
 
       - name: Deploy Edge Functions
         if: steps.backend-config.outputs.configured == 'true'
-        run: supabase functions deploy --project-ref "$PROJECT_ID"
+        run: supabase functions deploy --remote="$PROJECT_ID" --yes
 
   deploy:
     environment:
